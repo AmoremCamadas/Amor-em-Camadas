@@ -1,0 +1,238 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amor em Camadas — Loja de Doces</title>
+  <meta name="description" content="Amor em Camadas —  Doces artesanais por camadas de carinho.">
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Amor em Camadas</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#produtos">Produtos</a>
+        <a href="#sobremim">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button id="cart-btn" aria-haspopup="dialog" aria-controls="cart-modal">Carrinho (<span id="cart-count">0</span>)</button>
+        <a class="whatsapp-btn" href="https://wa.me/5514996141608 " target="_blank" rel="noopener">WhatsApp</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobremim">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Amor em Camadas</h1>
+          <p>Doces artesanais por camadas de carinho — encomendas e lembrancinhas.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#produtos">Ver produtos</a>
+            <a class="btn ghost" href="https://wa.me/5514996141608?text=Olá! Gostaria de fazer uma encomenda." target="_blank">
+  Encomendar
+</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="logo.jpg" alt="Logo" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Produtos -->
+<section id="produtos" class="produtos">
+  <div class="container">
+    <h2>Produtos em destaque</h2>
+    <div class="grid" id="product-grid">
+      
+      <article class="card" data-id="1" data-name="Bombom de Uva Branco" data-price="10.50" data-desc="Uvas com brigadeiro de ninho e cobertura fracionada branca." data-image="uva branco.jpg">
+        <img src="uva branco.jpg" alt="Bombom de Uva" loading="lazy">
+        <div class="card-body">
+          <h3>Bombom de Uva Branco</h3>
+          <p class="price">R$ 10,50</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="1">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="2" data-name="Caixinha de Brigadeiros" data-price="8.50" data-desc="Brigadeiros com 10g de ninho e cacau 50%." data-image="caixa briga.jpg">
+        <img src="caixa briga.jpg" alt="Caixinha de Brigadeiros" loading="lazy">
+        <div class="card-body">
+          <h3>Caixinha de Brigadeiros</h3>
+          <p class="price">R$ 8,50</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="2">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="3" data-name="Coxinha de Morango" data-price="13.50" data-desc="Brigadeiro 50% cacau envolto no morango e coberto com granulado." data-image="coxinha.jpg">
+        <img src="coxinha.jpg" alt="Coxinha de Morango" loading="lazy">
+        <div class="card-body">
+          <h3>Coxinha de Morango</h3>
+          <p class="price">R$ 13,50</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="3">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="4" data-name="Morango do Amor" data-price="15.00" data-desc="Brigadeiro de ninho envolto no morango e coberto com caramelo!" data-image="morango amor.jpg">
+        <img src="morango amor.jpg" alt="Morango do Amor" loading="lazy">
+        <div class="card-body">
+          <h3>Morango do Amor</h3>
+          <p class="price">R$ 15,00</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="4">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="5" data-name="Coxinha de Uva" data-price="12.50" data-desc="Brigadeiro 50% cacau nas uvas verdes envoltos no granulado!" data-image="coxinha de uva.jpg">
+        <img src="coxinha de uva.jpg" alt="Coxinha de Uva" loading="lazy">
+        <div class="card-body">
+          <h3>Coxinha de Uva</h3>
+          <p class="price">R$ 12,50</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="5">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-id="6" data-name="Bombom de Ninho com Morango" data-price="12.00" data-desc="Brigadeiro de ninho com morango fresco e cobertura." data-image="bombom ninho m.jpg">
+        <img src="bombom ninho m.jpg" alt="Bombom de Ninho com Morango" loading="lazy">
+        <div class="card-body">
+          <h3>Bombom de Ninho com Morango</h3>
+          <p class="price">R$ 12,00</p>
+          <div class="card-actions">
+            <button class="btn small view-btn">Ver</button>
+            <button class="btn small" data-add="6">Adicionar</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+          <!-- more products can be added here -->
+        </div>
+      </div>
+    </section>
+
+        <!-- Sobre -->
+    <section id="sobremim" class="sobre">
+      <div class="container">
+        <h2>Sobre a Amor em Camadas</h2>
+        <div class="about-grid">
+          <div>
+            <p>Na Amor em Camadas, cada doce é preparado com carinho, cuidado e um toque especial de amor.</p>
+            <p>"Façam tudo com amor." — 1 Coríntios 16:14</p>
+            <p>Garanta já o seu pedido e surpreenda quem você ama!</p>
+            <ul>
+              <li>Doces Deliciosos</li>
+              <li>Atendimento personalizado</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+   <!-- Font Awesome (no <head>) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-papqV5..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<section class="contato" id="contato" style="background: #c94a7c; padding: 3rem 1rem;">
+  <div class="container" style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center;">
+
+    <!-- Logo -->
+    <div style="flex: 1 1 250px; max-width: 280px; text-align: center;">
+      <img src="logo.jpg" alt="Logo Amor em Camadas" style="max-width: 180px; margin-bottom: 1rem;" />
+    </div>
+
+    <!-- Redes Sociais -->
+    <div style="flex: 1 1 250px; max-width: 280px; text-align: center;">
+      <h2 style="color: #ffffff; margin-bottom: 1rem;">REDES SOCIAIS</h2>
+      <div style="display: flex; justify-content: center; gap: 1.5rem;">
+        
+
+        <div style="text-align: center;">
+          <a href="https://www.instagram.com/doces_amoremcamadas/" target="_blank" style="color: #d42d4b; font-size: 2.5rem;">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <div style="color: #ffffff; margin-top: 0.3rem;">@doces_amoremcamadas</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Contato -->
+    <div style="flex: 1 1 250px; max-width: 280px; text-align: left;">
+      <h2 style="color: #ffffff; margin-bottom: 1rem;">Contato</h2>
+      <ul style="list-style: none; padding-left: 0; font-size: 1.1rem; color: #ffffff;">
+        <li style="margin-bottom: 0.8rem;">
+          <i class="fab fa-whatsapp" style="color: #25d366; margin-right: 0.5rem;"></i>
+          (12) 992073874
+        </li>
+        <li style="margin-bottom: 0.8rem;">
+          <i class="fab fa-whatsapp" style="color: #25d366; margin-right: 0.5rem;"></i>
+          (14) 996141608
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Modals -->
+  <dialog id="product-modal" class="modal">
+    <button class="modal-close" id="modal-close">×</button>
+    <div class="modal-body">
+      <img id="modal-image" src="" alt="">
+      <div class="modal-info">
+        <h3 id="modal-name"></h3>
+        <p id="modal-desc"></p>
+        <p class="price" id="modal-price"></p>
+        <div class="modal-actions">
+          <label>Qtd <input id="modal-qty" type="number" min="1" value="1"></label>
+          <button id="modal-add" class="btn primary">Adicionar ao carrinho</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="cart-modal" class="modal">
+    <button class="modal-close" id="cart-close">×</button>
+    <div class="modal-body cart-body">
+      <h3>Seu carrinho</h3>
+      <div id="cart-items"></div>
+      <p class="cart-total">Total: R$ <span id="cart-total">0.00</span></p>
+      <div class="cart-actions">
+        <button id="checkout" class="btn primary">Finalizar pedido</button>
+        <button id="clear-cart" class="btn ghost">Limpar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="java.js" defer></script>
+</body>
+</html>
